@@ -129,6 +129,36 @@
         "type": "WiFi",
         "qrCode": "KH003",
         "note": "Số 87 Trần phú, Kp Phước Thuận (Bến cam),Phường Nhơn trạch, tp Đồng nai Hoàng Hồ Nghĩa"
+    },
+      {
+        "name": "Trạm sạc Xương rồng 1",        
+        "phone": "0971234567",
+        "id": "catthanh/cmnd/ws/5678/1234/383e516e6f7c/state",
+        "web": "https://tramsac.github.io/main/?ls=eyJkZXZpY2VfaWQiOiIzODNlNTE2ZTZmN2MiLCJtdXJsIjoid3NzOi8vYnJva2VyLmhpdmVtcS5jb206ODg4NC9tcXR0IiwidXNlcl9pZCI6IjEyMzQiLCJob21lX2lkIjoiNTY3OCIsImFwcF9pZCI6ImNhdHRoYW5oIn0",
+        "deviceId": "Y6W20260545550",
+        "type": "WiFi",
+        "qrCode": "KH003",
+        "note": "Tram sạc hồ xương rông thái nguyên b1 khách anh Hưng 5/12/26"
+    },
+      {
+        "name": "Trạm sạc Xương rồng 2",        
+        "phone": "0971234567",
+        "id": "catthanh/cmnd/ws/5678/1234/10521c9c3e48/state",
+        "web": "https://tramsac.github.io/main/?ls=eyJkZXZpY2VfaWQiOiIxMDUyMWM5YzNlNDgiLCJtdXJsIjoid3NzOi8vYnJva2VyLmhpdmVtcS5jb206ODg4NC9tcXR0IiwidXNlcl9pZCI6IjEyMzQiLCJob21lX2lkIjoiNTY3OCIsImFwcF9pZCI6ImNhdHRoYW5oIn0",
+        "deviceId": "Y6W20260521918",
+        "type": "WiFi",
+        "qrCode": "KH003",
+        "note": "Tram sạc hồ xương rông thái nguyên b2 khách anh Hưng 5/12/26"
+    },
+     {
+        "name": "Bãi xe M1",        
+        "phone": "0971234567",
+        "id": "catthanh/cmnd/ws/5678/1234/383e51d02440/state",
+        "web": "https://tramsac.github.io/main/?ls=eyJkZXZpY2VfaWQiOiIzODNlNTFkMDI0NDAiLCJtdXJsIjoid3NzOi8vYnJva2VyLmhpdmVtcS5jb206ODg4NC9tcXR0IiwidXNlcl9pZCI6IjEyMzQiLCJob21lX2lkIjoiNTY3OCIsImFwcF9pZCI6ImNhdHRoYW5oIn0",
+        "deviceId": "Y6W20260414526",
+        "type": "WiFi",
+        "qrCode": "KH003",
+        "note": "ANH CƯỜNG BÃI XE M1 BẮC NINH"
     }
 ]
 
